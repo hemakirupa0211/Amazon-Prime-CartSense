@@ -1,0 +1,11 @@
+Customer_ID,Cart_Value,Items_Added,Purchased,Discount_Used,Customer_Segment
+101,2500,3,No,No,Medium Value
+102,1500,2,Yes,Yes,Medium Value
+103,4000,5,No,No,High Value
+104,800,1,Yes,Yes,Low Value
+105,3000,4,Yes,Yes,Medium Value
+106,1200,2,No,No,Low Value
+107,5000,6,Yes,Yes,High Value
+108,2200,3,No,No,Medium Value
+109,1800,2,Yes,Yes,Medium Value
+110,3500,4,No,No,High Value
